@@ -4,7 +4,7 @@ const app = express()
 const port = 3500 
 
 app.get('/', (req, resp) => {
-    resp.send("Node application from scratch")
+    resp.send("Creating node application on Expense Tracker")
 })
 
 
